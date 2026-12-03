@@ -5,6 +5,7 @@ import { join } from 'node:path'
 import { api } from './routes/api.js'
 import { connect } from './config/database.js'
 
+
 const app = express()
 const dist = fileURLToPath(new URL('../frontend/dist/', import.meta.url))
 app.disable('x-powered-by')
