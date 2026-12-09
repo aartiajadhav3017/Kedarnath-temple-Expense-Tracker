@@ -1,6 +1,6 @@
-// Vercel entry: every /api/* request is routed here (see vercel.json).
-import { app } from '../backend/app.js'
-import { connect } from '../backend/config/database.js'
+// Vercel entry for the backend project: every request is routed here (see backend/vercel.json).
+import { app } from '../app.js'
+import { connect } from '../config/database.js'
 
 let ready
 export default async function handler(req, res) {
